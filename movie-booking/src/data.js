@@ -1,0 +1,21 @@
+const movies = [
+  { id: 1, title: "RRR", image: "https://imgs.search.brave.com/GVpxiSa0Jn2wZU0OvJJ70rKDWYn8eJfLWsnw-ne6Aa4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzRlLzhk/L2JmLzRlOGRiZjBk/M2RkZDFmZDNmYzhh/ZThkOTRiNDA2MmM3/LmpwZw" },
+  { id: 2, title: "KGF 2", image: "https://imgs.search.brave.com/kSuimK2tdG7sgRVhG0DMG0ENLGiiYqE5jJ4-2SOPMi8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzU5L2Ew/L2Q4LzU5YTBkODU4/YTc2MzNiNTQyNDU3/YjlmNmE2NDU4YTQ2/LmpwZw" },
+  { id: 3, title: "Pushpa", image: "https://imgs.search.brave.com/LwNpMA6dJSPLujth7ln1PkcAcatlstBUCmqGbb4xgBU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c2Frc2hpLmNvbS9n/YWxsZXJ5X2ltYWdl/cy8yMDI0LzEyLzQv/UHVzaHBhJTIwMiUy/MFRoZSUyMFJ1bGUl/MjBIRCUyME1vdmll/JTIwU3RpbGxzJTIw/QWxsXzIzLmpwZw" },
+  { id: 4, title: "Jawan", image: "https://imgs.search.brave.com/mvIdFnm3aq4427gb-PjU-Uq7oPMYtPm9DCEtOJX_fMw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDEyMDIy/NzAyLmpwZw" },
+  { id: 5, title: "Pathaan", image: "https://imgs.search.brave.com/9amveijCD_kSZXCLhbU2yt5opQJcr7SdMEUUDESae94/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/NS5ib2xseXdvb2Ro/dW5nYW1hLmluL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDIzLzA4/L0phd2FuLTI0LTMy/MngxOTguanBn" },
+  { id: 6, title: "Avatar", image: "https://imgs.search.brave.com/6pZQjshLmH-PgBAc6xNRpd8H0TuJ3IFmloVN5g1sOqE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/NC5ib2xseXdvb2Ro/dW5nYW1hLmluL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDI2LzAx/L0RodXJhbmRoYXIx/LTItMzIyeDIzNC5q/cGc" },
+  { id: 7, title: "Interstellar", image: "https://imgs.search.brave.com/usgOP-Mfsy4-6XyLPV4eMqwFcJbD-S_JunYQuNzk8yc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjF3Zy01WVlwS0wu/anBn" },
+  { id: 8, title: "Inception", image: "https://imgs.search.brave.com/usgOP-Mfsy4-6XyLPV4eMqwFcJbD-S_JunYQuNzk8yc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjF3Zy01WVlwS0wu/anBn" },
+  { id: 9, title: "Bahubali", image: "https://imgs.search.brave.com/Z3a1MD448KFgp2YLakiYwwlIbYUcbLdCsCthXFRQZpU/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9qaW90/dmltYWdlcy5jZG4u/amlvLmNvbS9kYXJl/X2ltYWdlcy9zaG93/cy9lcGdkYXRhLzM2/Y2E2ZmY3MjIxZmRl/YTVmYmU4NTRiMzQ1/MjczZTVmLmpwZz93/aWR0aD0zMDA" },
+  { id: 10, title: "Dangal", image: "https://imgs.search.brave.com/GGwni8iMmZIB3_TAhsYPy_oVlF2o1fOurMZW0hcEll8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMud2lraWEubm9j/b29raWUubmV0L2Rp/c25leS9pbWFnZXMv/OS85OS9EYW5nYWxf/UG9zdGVyLmpwZy9y/ZXZpc2lvbi9sYXRl/c3Qvc2NhbGUtdG8t/d2lkdGgtZG93bi81/MTY_Y2I9MjAxNjA3/MTAwNDUyMTc" },
+  { id: 11, title: "Titanic", image: "https://imgs.search.brave.com/bgcLeKH31i6yVKIj95HGAdkNud8aRiBTFjb8SQopYWg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDE5MzQ3/NjQuanBn" },
+  { id: 12, title: "Avengers", image: "https://imgs.search.brave.com/0LwBRkRjYke7esrEJ5e2ExIt5dcsIGVp-NyPXUefFcU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDIxNjI3/ODEuanBn" },
+  { id: 13, title: "Batman", image: "https://imgs.search.brave.com/qLVSjyQGSvBz2LQmIXj4r1ml6Lzb0pfCZCjC-MjCdYM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Y29tbW9uc2Vuc2Vt/ZWRpYS5vcmcvc2l0/ZXMvZGVmYXVsdC9m/aWxlcy9zdHlsZXMv/cmF0aW9fMTZfOV9z/bWFsbC9wdWJsaWMv/c2NyZWVuc2hvdHMv/Y3NtLW1vdmllL2lu/dGVyc3RlbGxhci0x/LmpwZw" },
+  { id: 14, title: "Superman", image: "https://imgs.search.brave.com/IHpX9zR1RmPLRyC9M0vwwDG5lUhwLCdJHtwBAQg1-fY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZGVub2ZnZWVrLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/NC8wOS9DaHJpc3Rv/cGhlci1SZWV2ZS1p/bi1TdXBlcm1hbi10/aGUtTW92aWUuanBl/Zz9yZXNpemU9NzY4/LDQzMg" },
+  { id: 15, title: "Iron Man", image: "https://imgs.search.brave.com/88mVg68pzMvkCZ6h7UcNGK4E5MC5x0_TCRAOTlt2FlY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbS5y/ZWRpZmYuY29tL21v/dmllcy8yMDI2L2Zl/Yi8wOWhvbGx5d29v/ZC1tb3ZpZXMyLmpw/Zz93PTY3MCZoPTkw/MA" },
+  { id: 16, title: "Thor", image: "https://imgs.search.brave.com/GvQKTNKFkb6T3gLCq9fXIo55bEfgJGTjuciSxtzDXtU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDIxNjI3/NzIuanBn"}
+    
+];
+
+export default movies;

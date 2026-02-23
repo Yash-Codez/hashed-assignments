@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+
+<div class="bg-white shadow-lg p-6 rounded w-80">
+
+    <h2 class="text-xl font-semibold mb-4 text-center">Calculator</h2>
+
+    <!-- INPUTS -->
+    <input id="num1" type="number" placeholder="Enter first number"
+        class="border w-full p-2 mb-3 rounded">
+
+    <input id="num2" type="number" placeholder="Enter second number"
+        class="border w-full p-2 mb-4 rounded">
+
+    <!-- BUTTONS -->
+    <div class="grid grid-cols-2 gap-3 mb-4">
+        <button onclick="calculate('+')" class="bg-blue-500 text-white p-2 rounded">Add</button>
+        <button onclick="calculate('-')" class="bg-green-500 text-white p-2 rounded">Subtract</button>
+        <button onclick="calculate('*')" class="bg-purple-500 text-white p-2 rounded">Multiply</button>
+        <button onclick="calculate('/')" class="bg-red-500 text-white p-2 rounded">Divide</button>
+    </div>
+
+    <!-- OUTPUT -->
+    <div id="output" class="bg-gray-200 p-3 rounded text-center font-semibold">
+        Result will appear here
+    </div>
+
+</div>
+
+<script>
+
+function calculate(op) {
+
+    const n1 = parseFloat(document.getElementById("num1").value);
+    const n2 = parseFloat(document.getElementById("num2").value);
+    const output = document.getElementById("output");
+
+    if (isNaN(n1) || isNaN(n2)) {
+        output.innerText = "Enter valid numbers";
+        return;
+    }
+
+    let result;
+
+    switch(op) {
+        case '+':
+            result = n1 + n2;
+            break;
+        case '-':
+            result = n1 - n2;
+            break;
+        case '*':
+            result = n1 * n2;
+            break;
+        case '/':
+            if (n2 === 0) {
+                output.innerText = "Cannot divide by zero";
+                return;
+            }
+            result = n1 / n2;
+            break;
+    }
+
+    output.innerText = "Result: " + result;
+}
+
+</script>
+
+</body>
+</html>
